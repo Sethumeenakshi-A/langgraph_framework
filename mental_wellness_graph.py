@@ -71,7 +71,7 @@ class WellnessState(BaseModel):
     messages: Annotated[list, operator.add] = []
 
 
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.7)
+llm = ChatOpenAI(model="gpt-4.1-mini", temperature=0.7)
 
 
 def understand_mood(state: WellnessState) -> dict:

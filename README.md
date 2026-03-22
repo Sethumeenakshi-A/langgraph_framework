@@ -224,13 +224,18 @@ cd langgraph_framework
 
 # 2. Create a virtual environment
 python -m venv venv
-source venv/bin/activate        # On Windows: venv\Scripts\activate
+# macOS/Linux
+source venv/bin/activate
+# Windows PowerShell
+.\venv\Scripts\Activate.ps1
+# Windows CMD
+venv\Scripts\activate.bat
 
 # 3. Install dependencies
 pip install -r requirements.txt
 
 # 4. Set up your API key
-cp .env.example .env
+
 # Edit .env and add your OpenAI API key
 
 # 5. Run the inventory check
